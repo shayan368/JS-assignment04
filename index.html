@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASS P-04</title>
+</head>
+<body>
+    LECTURE: The switch Statement<br>
+1. Use a switch statement to log the following string for the given ' Language':<br>
+chinese or mandarin: MOST number of native speakers!"<br>
+spanish: 2nd place in number of native speakers'<br>
+english: "3rd place'<br>
+hindi: Number 4'<br>
+arabic: '5th most spoken language'<br>
+for all other simply log 'Great language too :D<br>
+<br>
+LECTURE: The Conditional (Terary) Operator<br>
+1. If your country's population is greater than 33 million, use the ternary operator<br>
+to log a string like this to the console: 'Portugal's population is above average'.<br>
+Otherwise, simply log Portugal's population is below average'. Notice how only<br>
+one word changes between these two sentences!<br>
+2. After checking the result, change the population temporarily to 13 and then to<br>
+130. See the different results, and set the population back to original<br>
+</body>
+<script>
+
+    // ANSWER 01
+
+    let language = prompt("enter these languages (chinese or mandarin,spanish,english,hindi,arabic)")
+    
+    switch (language.toLowerCase()) {
+        //tolowercase use for enter any type of letter capital or small they convert into small letter due to lower case
+            case 'chinese':
+            case  'mandarin':
+            console.log("most number of native speaker")    
+            break;
+            case  'spanish':
+            console.log("2nd place in number of native speaker")    
+            break;
+    
+            case  'english':
+            console.log("3rd place in number of native speaker")    
+            break;
+            case  'hindi':
+            console.log("4th place in number of native speaker")    
+            break;
+            case  'arabic':
+            console.log("5th most spoken language")    
+            break;
+    
+        default:
+            console.log("great number to : D")
+    }
+
+    // ANSWER 02
+    // let country = "Pakistan"
+    // let population = prompt("Enter population")
+
+    // population >= 33 ? console.log(`${country} is above average`) : console.log(`${country} is belove average`);
+
+    // ANSWER 03
+
+    // CHEAK 13 & 130 
+
+    // let country = "Pakistan"
+    // let population = 13
+
+    // population >= 33 ? console.log(`${country} is above average`) : console.log(`${country} is belove average`);
+
+    let country = "Pakistan"
+    let population = 130
+
+    population >= 33 ? console.log(`${country} is above average`) : console.log(`${country} is belove average`);
+
+
+</script>
+</html>
